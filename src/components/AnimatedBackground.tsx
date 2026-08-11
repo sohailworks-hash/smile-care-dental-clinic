@@ -88,7 +88,7 @@ export default function AnimatedBackground() {
   }, []);
 
   return (
-    <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-gradient-soft">
+    <div className="pointer-events-none absolute inset-0 z-0 h-screen overflow-hidden bg-gradient-soft sm:fixed sm:h-auto">
       {/* Soft gradient blobs */}
       <div className="bg-blob animate-pulse-glow left-[-10%] top-[-5%] h-[40rem] w-[40rem] bg-teal-200/60" />
       <div
